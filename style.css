@@ -16,3 +16,7 @@ body{
     padding: 15px;
     box-shadow: 2px 5px 10px 5px #d3d3d3;
 }
+
+main{
+    margin: 15px 0px;
+}
