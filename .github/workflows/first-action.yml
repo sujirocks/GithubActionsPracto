@@ -1,9 +1,12 @@
-name: First GA Workflow
-'on':
+name: first Workflow
+
+on: 
   workflow_dispatch: null
+
 jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      '-name': Print greeting
-      run: echo"Hello World"
+    build: 
+      runs-on: ubuntu-latest
+
+      steps:
+        - name: Print Greeting
+          run: echo "Hello World"
